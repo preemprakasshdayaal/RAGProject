@@ -1,0 +1,1 @@
+print("RAG Project started with uv")
